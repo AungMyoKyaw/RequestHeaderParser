@@ -1,18 +1,33 @@
 {
-  "name": "request_header_parser",
+  "name": "request-header-parser",
   "version": "1.0.0",
-  "description": "Request Header Parser",
+  "description": "Request Header Parser - A microservice that returns client header information",
   "main": "index.js",
-  "dependencies": {
-    "express": "^4.14.0",
-    "npm": "^3.10.8"
-  },
-  "devDependencies": {},
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node index.js"
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "request",
+    "header",
+    "parser",
+    "api",
+    "microservice"
+  ],
   "author": "Aung Myo Kyaw",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aungmyokyaw/RequestHeaderParser.git"
+  }
 }
